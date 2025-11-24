@@ -706,7 +706,7 @@ xandr.com, 13709, RESELLER
 contextweb.com, 563017, RESELLER, 89ff185a4c4e857c
 
 ==== Liftoff ====
-OWNERDOMAIN=webstore168.onrender.com
+OWNERDOMAIN=webstore80.onrender.com
 vungle.com,6494bb67cec8d700113d2ad9,DIRECT,c107d686becd2d77
 33across.com,001Pg0000197KcKIAU,RESELLER,bbea06d9c4d2853c
 Contextweb.com,562852,RESELLER,89ff185a4c4e857c
